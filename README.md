@@ -2,8 +2,6 @@
 
 A legacy prototype for matching students to companies and shortlisting candidates against company requirements.
 
-> **Attribution:** Originally published by Vikash Jha — [https://github.com/vikashjha2050/Job-recommendation-system](https://github.com/vikashjha2050/Job-recommendation-system). Republished with permission. See [ATTRIBUTION.md](ATTRIBUTION.md).
-
 ## Repository cleanup notes
 - Removed bundled Flask framework source and compiled bytecode; install dependencies through pip instead.
 - Removed the original CSV datasets and resume PDF because the supplied data contained names, grades, contact details, or other personal information. Provide your own lawfully obtained, anonymized datasets before running the scripts.
